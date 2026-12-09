@@ -5,8 +5,8 @@ import { Icon } from "astro-icon/components";
 <div class="official-banner">
   <div class="words py-1">
     <div class="d-flex align-items-center flex-wrap gap-0.5">
-      <span aria-hidden="true"
-        ><svg
+      <span aria-hidden="true">
+        <svg
           xmlns="http://www.w3.org/2000/svg"
           width="1em"
           height="1em"
@@ -18,7 +18,8 @@ import { Icon } from "astro-icon/components";
             d="M12 3L1 9l11 6l9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17z"
           ></path>
         </svg>
-      </span>&nbsp;
+      </span>
+      &nbsp;
       <span class="small"> 来自 mcenahle 的官方教育相关网站。 </span>
       <button
         class="btn btn-link btn-sm p-0"
@@ -28,7 +29,7 @@ import { Icon } from "astro-icon/components";
         aria-expanded="false"
         aria-controls="bannerDetails"
       >
-        这是你知道的方式。 <Icon name="mdi:arrow-down-drop" />
+        如何验证此消息？ <Icon name="mdi:arrow-down-drop" />
       </button>
     </div>
 
@@ -37,21 +38,26 @@ import { Icon } from "astro-icon/components";
         <div class="col-md-6">
           <h2 class="h6 fw-bold">官方网站使用 mcenahle.edu.pl</h2>
           <p class="mb-0">
-            一个 mcenahle.edu.pl 网站意味着你位于 <a
+            一个 mcenahle.edu.pl 网站意味着你位于{" "}
+            <a
               href="https://mcenahle.dev/ecosystem/"
               target="_blank"
               style="color:white"
-              ><u>mcenahle 的生态系统</u>&nbsp;
-              <Icon name="mdi:open-in-new" /></a
-            > 之中，且由于是 .edu.pl 结尾，为教育相关的网站。但 mcenahle 声明：不会用于伪造大学网站。
+            >
+              <u>mcenahle 的生态系统</u>&nbsp;
+              <Icon name="mdi:open-in-new" />
+            </a>{" "}
+            之中，且由于是 .edu.pl 结尾，为教育相关的网站。但 mcenahle
+            声明：不会用于伪造大学网站。
           </p>
         </div>
 
         <div class="col-md-6">
           <h2 class="h6 fw-bold">安全网站使用 HTTPS</h2>
           <p class="mb-0">
-            一把锁的标志（<Icon name="mdi:lock" />），或者 https://
-            前缀，意味着你已经安全的连接到了 mcenahle 的网站。
+            一把锁的标志（
+            <Icon name="mdi:lock" />
+            ），或者 https:// 前缀，意味着你已经安全的连接到了 mcenahle 的网站。
           </p>
         </div>
       </div>
