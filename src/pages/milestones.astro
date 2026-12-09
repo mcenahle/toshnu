@@ -1,0 +1,33 @@
+---
+import Layout from "../layouts/Layout.astro";
+
+const title = "里程碑";
+---
+
+<Layout title={title}>
+  <h2>{title}</h2>
+  <div class="form-check">
+    <input class="form-check-input" type="checkbox" checked disabled />
+    <label class="form-check-label">完成大一大二学期</label>
+  </div>
+
+  <div class="form-check">
+    <input class="form-check-input" type="checkbox" disabled />
+    <label class="form-check-label">完成大三上学期</label>
+  </div>
+
+  <div class="form-check">
+    <input class="form-check-input" type="checkbox" disabled />
+    <label class="form-check-label">完成转段考试</label>
+  </div>
+
+  <div class="form-check">
+    <input class="form-check-input" type="checkbox" disabled />
+    <label class="form-check-label">转段考试合格</label>
+  </div>
+
+  <div class="form-check">
+    <input class="form-check-input" type="checkbox" disabled />
+    <label class="form-check-label">专科毕业</label>
+  </div>
+</Layout>
