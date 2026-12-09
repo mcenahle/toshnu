@@ -1,3 +1,5 @@
+@import url("/fonts/SourceHanSerifSC-Regular/result.css");
+
 html {
   scroll-behavior: smooth;
 }
@@ -11,6 +13,7 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  font-family: "Source Han Serif SC", sans-serif;
 }
 
 body::before {
